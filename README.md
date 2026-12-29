@@ -1,12 +1,20 @@
-# ☕ Responsive Coffee Website
-## [Watch it on youtube](https://youtu.be/kObf5-dJMpw)
-### ☕ Responsive Coffee Website
+# Coffee
 
-- Responsive Coffee Website Using HTML CSS & JavaScript
-- Smooth scrolling in each section.
-- Developed first with the Mobile First methodology, then for desktop.
-- Compatible with all mobile devices and with a beautiful and pleasant user interface.
+A coffee shop with a menu, an order basket and a pour-over that brews as you scroll. It works on phones and computers.
 
-💙 Join the channel to see more videos like this. [Bedimcode](https://www.youtube.com/c/Bedimcode)
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-![preview img](/preview.png)
+## Run it
+
+Open `index.html` in a browser. There is nothing to install.
+
+## Change it
+
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
+
+This is a demo. Orders are not sent anywhere.
+
+## Source
+
+Started from [responsive-coffee-website](https://github.com/bedimcode/responsive-coffee-website) by Bedimcode. The page, styles and scripts were rewritten; the images come from the original.

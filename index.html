@@ -1,75 +1,52 @@
 <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-        <!--=============== FAVICON ===============-->
-        <link rel="shortcut icon" href="" type="image/x-icon">
-
-        <!--=============== BOXICONS ===============-->
-        
-
-        <!--=============== CSS ===============-->
-        <link rel="stylesheet" href="">
-
-        <title>Responsive coffee website - Bedimcode</title>
-    </head>
-    <body>
-        <!--==================== LOADER ====================-->
-        
-
-        <!--==================== HEADER ====================-->
-        <header class="header" id="header">
-            
-        </header>
-
-        <!--==================== MAIN ====================-->
-        <main>
-            <!--==================== HOME ====================-->
-            <section class="home grid" id="home">
-                
-            </section>
-
-            <!--==================== ESPECIALTY ====================-->
-            <div class="specialty section container" id="specialty">
-                
-            </div>
-
-            <!--==================== PRODUCTS ====================-->
-            <section class="products section" id="products">
-                
-            </section>
-
-            <!--==================== QUALITY ====================-->
-            <section class="quality section" id="premium">
-                
-            </section>
-
-            <!--==================== LOGOS ====================-->
-            <section class="logo section">
-                
-            </section>
-
-            <!--==================== BLOG ====================-->
-            <section class="blog section" id="blog">
-                
-            </section>
-        </main>
-
-        <!--==================== FOOTER ====================-->
-        <footer class="footer">
-            
-        </footer>
-
-
-        <!--========== SCROLL UP ==========-->
-        
-
-        <!--=============== MIXITUP FILTER ===============-->
-        <script src=""></script>
-
-        <!--=============== MAIN JS ===============-->
-        <script src=""></script>
-    </body>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coffee | Coffee shop</title>
+<meta name="claude:search" content="A coffee shop with hot coffee, bakes and cakes, an order basket, and a pour-over you brew yourself by scrolling.">
+<meta name="description" content="A coffee shop with hot coffee, bakes and cakes, an order basket, and a pour-over you brew yourself by scrolling.">
+<link rel="icon" href="img/latte.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Coffee.</a>
+  <nav aria-label="Main"><a href="#menu">Menu</a><a href="#brew">Brew it</a><a href="#kit">The kit</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div class="say"><h1><span><i>Sit down.</i></span> <span><i>It&rsquo;s nearly</i></span> <span><i>ready.</i></span></h1><p>Four coffees, and something sweet to go next to them.</p><a class="btn" href="#menu">See the menu</a></div>
+  <div class="cup"><svg viewBox="0 0 300 220" aria-hidden="true"><path d="M90 210c-40-50 40-80 0-140S110 20 100 0"/><path d="M150 210c-40-50 40-80 0-140S170 20 160 0"/><path d="M210 210c-40-50 40-80 0-140S230 20 220 0"/></svg><img src="img/latte.webp" alt="A red cup of coffee with a heart in the foam" width="445" height="393"></div>
+</div></section>
+<section class="menu" id="menu"><div class="wrap"><h2>Menu</h2><div id="filter" role="group" aria-label="Filter the menu"></div><ul id="list"></ul></div></section>
+<section class="brew" id="brew" data-pin><div class="stage"><div class="wrap bw">
+  <div><h2>Brew one with us</h2><p class="clock"><strong id="clk">0:00</strong></p><p class="gr"><span id="grams">0</span> g of water</p><p id="step"></p></div>
+  <svg viewBox="0 0 320 450" aria-hidden="true"><defs><clipPath id="top"><path d="M52 60h216l-86 150h-44z"/></clipPath><clipPath id="bot"><path d="M140 214h40l78 190q6 26-20 26H82q-26 0-20-26z"/></clipPath></defs>
+    <path class="glass" d="M44 56h232l-94 158 84 192q8 30-26 30H80q-34 0-26-30l84-192z"/>
+    <path class="paper" d="M52 60h216l-86 150h-44z"/>
+    <g clip-path="url(#top)"><rect id="slurry" x="40" y="60" width="240" height="160"/><path class="bed" d="M100 146h120l-38 66h-44z"/></g>
+    <g clip-path="url(#bot)"><g id="pot"><path id="surf" d="M-320 6q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0V260H-320z"/></g></g>
+    <rect id="stream" x="156" y="-80" width="8" height="170" rx="4"/><circle id="drop" cx="160" cy="226" r="5"/>
+    <path class="wood" d="M118 196h84l8 26h-100z"/></svg>
+</div></div></section>
+<section class="kit" id="kit"><div class="wrap two"><div class="pair"><img src="img/chemex.webp" alt="A glass pour-over coffee maker with a wooden collar" width="977" height="854" loading="lazy"><img src="img/kettle.webp" alt="A matt black kettle pouring" width="536" height="561" loading="lazy"></div>
+  <div><h2>Take the kit home</h2><p>The glass brewer, the black kettle and a bag of our coffee. $94.99 for all three.</p><button class="btn" id="kitadd" type="button">Add the kit</button></div></div></section>
+</main>
+<footer><div class="wrap foot">
+<div><h2>See you tomorrow</h2></div>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your order</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="script.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>
